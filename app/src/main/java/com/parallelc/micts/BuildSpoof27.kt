@@ -50,7 +50,7 @@ internal object BuildSpoof27 {
         try {
             field.set(null, value)
         } catch (original: IllegalAccessException) {
-            if (Build.VERSION.SDK_INT != 37) throw original
+            if (Build.VERSION.SDK_INT < 37) throw original
             // Prefer a framework implementation if exposed to this module classloader.
             val frameworkSucceeded = runCatching {
                 val helper = Class.forName("de.robv.android.xposed.XposedHelpers")

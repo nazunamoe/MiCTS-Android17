@@ -27,11 +27,11 @@ android {
         }
     }
     namespace = "com.parallelc.micts"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         minSdk = 28
-        targetSdk = 36
+        targetSdk = 37
         versionCode = 70
         versionName = "2.7.3"
 
